@@ -29,6 +29,8 @@ The first start takes a few minutes while the images build. Flyway creates the d
 
 > **Rebuild after changing addresses.** `SITE_URL` and `API_PUBLIC_URL` are compiled into the website's browser code. After changing either one, run `docker compose up -d --build frontend`. Other settings only need `docker compose up -d`.
 
+> **"Ports are not available" error.** Something on your computer already uses that port, often a local PostgreSQL install on 5432. In `.env`, change `DB_PORT` (e.g. to `55432`), `BACKEND_PORT` or `FRONTEND_PORT`, then run `docker compose up -d` again.
+
 ---
 
 ## Settings
